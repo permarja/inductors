@@ -1,0 +1,5 @@
+{
+  "name": "ECF: seguiment inductors",
+  "description": "Eina d'anàlisi de dades d'inductors amb processament local i comparativa històrica.",
+  "requestFramePermissions": []
+}
